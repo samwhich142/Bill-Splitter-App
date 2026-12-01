@@ -8,6 +8,37 @@
   --accent-text: #ffffff;
   --accent-soft: #e3f3f0;
   --danger: #c0392b;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0f1419;
+  --card: #1a2129;
+  --text: #e6ebf0;
+  --muted: #94a0ad;
+  --border: #2d3742;
+  --accent: #2bb39f;
+  --accent-text: #0b1512;
+  --accent-soft: #1d3a35;
+  --danger: #ef6b5b;
+  color-scheme: dark;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.theme-toggle {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+  font-size: 1.05rem;
+  line-height: 1;
 }
 
 * {
